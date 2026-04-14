@@ -20,3 +20,19 @@ All notable changes to this project will be documented here.
 
 \- View notes feature
 
+
+
+\## v1.1.0
+
+\### Added
+
+\- Confirmation before deleting notes
+
+
+
+\### Improved
+
+\- Better display of notes with numbering
+
+\- User-friendly messages
+
